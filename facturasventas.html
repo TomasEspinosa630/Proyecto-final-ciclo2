@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formualario Ventas</title>
+    <link rel="stylesheet" href="../STATIC/CSS/facturas.css">
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+
+
+</head>
+<body>
+<center>
+    <img src="https://www.shutterstock.com/image-vector/runner-green-leafy-motion-graphic-260nw-2729769149.jpg" alt="" height="100px" width="100px">
+    <h1>FACTURA DE TUS PRODUCTOS</h1>
+    <form action="">
+         <!-- seccion  de cabecera de encabezado de factura -->
+        <table>
+            <caption>FACTURA DE VENTAS</caption>
+            <tr>
+                <th>Nombre Cliente</th>
+                <th><input type="text" name="" id="" size="20" required></th>
+                <th>Tipo de documento</th>
+                <th><select name="" id="tp">
+                    <option value="CC">CC</option>
+                    <option value="PPT">PPT</option>
+                    <option value="TI">TI</option>
+                </select></th>
+                <th>No.Documento</th>
+                <th><input type="text" name="" id="" size="25 required"></th>
+            </tr>
+            <!-- 2 fila -->
+            <tr>
+                <th>Direccion</th>
+                <th><input type="text" name="" id="dir" size="20"></th>
+                <th>Telefono</th>
+                <th><input type="text" name="" id="tel" size="20"></th>
+                <th>Empleado</th>
+                <th><input type="text" name="" id="emp" size="25"></th>
+            </tr>
+            <!-- seccion  de cabecera de detalle de factura -->
+
+
+            
+            <tr>
+    <th>REFERENCIA</th>
+    <th colspan="2">DESCRIPCION</th>
+    <th>CANTIDAD</th>
+    <th>VALOR UNITARIO</th>
+    <th>SUBTOTAL</th>
+</tr>
+
+<tbody id="detalle-factura">
+
+</tbody>
+            <!--  seccion de Adicionales -->
+
+
+            
+            <!-- SECCION LIQUIDACION FACTURA -->
+            
+            <tr>
+                <th colspan="2">FORMA DE PAGO</th>
+                <th colspan="2">
+                    <input type="radio" name="fp" id="radio1" value="Efectivo" onchange="mostrar();">Efectivo
+                    <br>
+                    <input type="radio" name="fp" id="radio2" value="Nequi" onchange="mostrar();">Nequi
+                    <br>
+                    <input type="radio" name="fp" id="radio3" value="TjCredito" onchange="mostrar()">TjCredito
+                    <br>
+                </th>
+                <!-- SUBTOTAL -->
+                <th>SUBTOTAL</th>
+                <td><input type="text" name="subt" id="subt" size="25" readonly></td>
+            </tr>
+            <tr>
+                <th colspan="4" rowspan="3">OBSERVACIONES: REVISE SU PEDIDO ENTREGADO  </th>
+                <th>IVA</th>
+                <td><input type="text" name="iva" id="iva" size="25" readonly></td>
+            </tr>
+            <tr>
+                <th>DESCUENTO</th>
+                <td><input type="text" name="desc" id="desc" size="25" readonly></td>
+            </tr>
+            <tr>
+                <th>NETO PAGO</th>
+                <td><input type="text" name="neto" id="neto" size="25" readonly></td>
+            </tr>
+            <tr>
+                <th colspan="2"><input type="reset" value="BORRAR"></th>
+                <th colspan="4"><input type="submit" value="ENVIAR" onclick="generar();"></th>
+            </tr>
+        </table>
+    </form>
+</center>
+<script src="../STATIC/JS/facturas.js"></script>
+    
+</body>
+</html>
